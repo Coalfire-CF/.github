@@ -9,8 +9,7 @@ permissions:
 
 jobs:
   refresh:
-    name: Refresh Dependabot
-    uses: Coalfire-CF/Actions/.github/workflows/automation-dependabot-refresh.yml@98d7df1f5b976f1ff0083b440f23a995c1c1cc2e # v1.7.2
+    uses: Coalfire-CF/Actions/.github/workflows/automation-dependabot-refresh.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3
     with:
       head_branch: ${{ github.head_ref || github.ref_name }}  # PR head, or current branch if not a PR
       include_github_actions: "true"
