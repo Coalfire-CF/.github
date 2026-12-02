@@ -24,7 +24,6 @@ on:
 
 jobs:
   terraform-format:
-    name: Check Terraform formatting
-    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-format.yml@98d7df1f5b976f1ff0083b440f23a995c1c1cc2e # v1.7.2
+    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-format.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3
     with:
       terraform_version: "1.13.3"

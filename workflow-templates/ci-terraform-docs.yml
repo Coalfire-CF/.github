@@ -16,5 +16,4 @@ on:
 
 jobs:
   terraform-docs:
-    name: Generate Terraform docs
-    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-docs.yml@98d7df1f5b976f1ff0083b440f23a995c1c1cc2e # v1.7.2
+    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-docs.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3

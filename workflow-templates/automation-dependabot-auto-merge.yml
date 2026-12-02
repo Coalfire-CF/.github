@@ -22,10 +22,9 @@ jobs:
     # pull_request_target: only Dependabot PRs. check_suite: only suites on
     # Dependabot branches; the reusable workflow's remerge job resolves and
     # filters the associated PR.
-    name: Auto-merge Dependabot updates
     if: >-
       (github.event_name == 'check_suite' &&
        startsWith(github.event.check_suite.head_branch, 'dependabot/')) ||
       github.event.pull_request.user.login == 'dependabot[bot]'
-    uses: Coalfire-CF/Actions/.github/workflows/automation-dependabot-auto-merge.yml@98d7df1f5b976f1ff0083b440f23a995c1c1cc2e # v1.7.2
+    uses: Coalfire-CF/Actions/.github/workflows/automation-dependabot-auto-merge.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3
     secrets: inherit
