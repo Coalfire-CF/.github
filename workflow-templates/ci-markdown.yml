@@ -16,4 +16,4 @@ jobs:
   # No job name: the org ruleset requires the check "check-markdown / Lint
   # Markdown files", and a job name would replace "check-markdown" in it.
   check-markdown:
-    uses: Coalfire-CF/Actions/.github/workflows/ci-markdown.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3
+    uses: Coalfire-CF/Actions/.github/workflows/ci-markdown.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
