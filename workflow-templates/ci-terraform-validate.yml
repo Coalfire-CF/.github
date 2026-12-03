@@ -15,7 +15,7 @@ on:
 
 jobs:
   terraform-validate:
-    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-validate.yml@76ba5afbfeda6e1cb3810eb3e119967330cb4c2e # v1.7.3
+    uses: Coalfire-CF/Actions/.github/workflows/ci-terraform-validate.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
     with:
       terraform_version: "1.13.3"
     secrets: inherit
