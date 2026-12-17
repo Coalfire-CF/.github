@@ -6,16 +6,17 @@ permissions:
   issues: write
   actions: read
 
+# push, not pull_request closed: the release jobs run in a GitHub Environment
+# whose branch rule admits only the default branch, and a pull_request run
+# (even a merged close) has ref refs/pull/<n>/merge, which the gate rejects.
 on:
-  pull_request:
-    types:
-      - closed
+  push:
     branches:
       - $default-branch
 
 jobs:
   create-release:
-    uses: Coalfire-CF/Actions/.github/workflows/release-please.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
+    uses: Coalfire-CF/Actions/.github/workflows/release-please.yml@d3da485e6dd22b8485447732bd4ca0fc865df5fd # v1.8.0
     # Immutable releases: assets upload to the draft, then this publishes it
     # (needs "draft" and "force-tag-creation" in release-please-config.json).
     with:
